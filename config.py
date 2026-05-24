@@ -21,6 +21,7 @@ CHAT_ID: str = os.getenv("CHAT_ID", "")
 MONITOR_URLS: list[str] = [
     "https://avtoticket.uz/trips/1726/1722401/2026-05-25",
     "https://avtoticket.uz/trips/1726/1722401/2026-05-28", 
+    "https://avtoticket.uz/trips/1726/1722401/2026-05-26",
 ]
 
 # ─── Polling Settings ──────────────────────────────────────────────────────────
